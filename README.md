@@ -1,5 +1,8 @@
 # Hartflix — Flutter Case Study
 
+[![CI](https://github.com/osmncnylmz/hartflix-case-study/actions/workflows/ci.yml/badge.svg)](https://github.com/osmncnylmz/hartflix-case-study/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A Flutter client for the SINFLIX case-study brief. It signs a user in against a
 hosted REST API, keeps the session token in the platform keychain, and drives a
 full-screen swipeable movie feed with server-backed favourites plus a profile
@@ -297,4 +300,4 @@ resolves dependencies, then checks formatting, analysis and tests. There is no
 
 ## License
 
-[MIT](LICENSE) © 2026 Osman Can YILMAZ
+MIT, see [LICENSE](LICENSE).
